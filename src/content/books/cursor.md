@@ -12,7 +12,7 @@ cover_image: /images/cover-13-cursor-2027.jpg
 cover_thumb: /images/thumbs/cover-13-cursor-2027.jpg
 edition_cover_thumb: /images/thumbs/cover-13-cursor.jpg
 
-description: "The AI-native IDE redefining how software gets written, and the complete guide to using it well. Now covering Plan and Debug modes, parallel agents, Bugbot, and the new pricing."
+description: "The AI-native IDE redefining how software gets written, and the complete guide to using it well. Now Grok Build: covering the rename, Plan and Debug modes, parallel agents, Bugbot, and the new pricing."
 chapter_count: null
 page_estimate: null
 
@@ -75,4 +75,4 @@ The difference is workflow discipline. This book teaches it.
 
 Whether you just installed Cursor, you're a daily user who wants to level up, or you're rolling out Cursor across a 200-person engineering org, this is the only book you need.
 
-**The 2027 Edition covers Cursor 3 and the Agents Window, Plan and Debug modes, Composer and Grok, Bugbot Autofix, plugins, SpaceX's acquisition of Cursor, The X Subscription, and every major release through November 2026.**
+**The 2027 Edition covers Cursor 3 and the Agents Window, Plan and Debug modes, Composer and Grok, Bugbot Autofix, plugins, SpaceX's acquisition of Cursor, The X Subscription, the November 2026 rename to Grok Build, and every major release through the end of 2026.**
