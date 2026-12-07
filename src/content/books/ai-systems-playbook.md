@@ -59,7 +59,7 @@ That confusion costs you. You paste the same prompt into three tabs to compare a
 
 **Multi-AI workflows.** Six workflow patterns, the art of the handoff, moving memory and context between platforms, and managing your toolkit so every subscription earns its keep.
 
-**Cross-platform strategies.** Privacy and data across platforms, prompts and instructions that travel, custom assistants (Projects, plugins, skills, Gems, Notebooks and Copilot agents), AI inside the tools you already use, and AI on your phone.
+**Cross-platform strategies.** Privacy and data across platforms, prompts and instructions that travel, custom assistants (Projects, plugins, skills, Notebooks and Copilot agents), AI inside the tools you already use, and AI on your phone.
 
 **Strategy, not just tactics.** How assistants and agents fail and how to check their work, how to build your personal AI strategy, and how to judge the next new tool without starting over.
 
