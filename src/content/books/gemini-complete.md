@@ -53,17 +53,17 @@ If your work already lives in Google Workspace, Gemini isn't an add-on: it's a f
 
 ## What's inside
 
-**Get started right.** Choose the right plan (Free, Google AI Plus, AI Pro, AI Ultra, or Workspace add-on), set up Gemini across web/Android/iOS/Chrome, understand the Gemini 4 models (Hydrogen, Neon, and Carbon), and have your first productive conversations.
+**Get started right.** Choose the right plan (Free, Google AI Plus, AI Pro, AI Ultra, or Workspace add-on), set up Gemini across web, Android, iOS, Mac, and Windows, understand the Gemini 4 models (Hydrogen, Neon, and Carbon), and have your first productive conversations.
 
 **Master the core skills.** Writing, research with Google Search grounding, everyday productivity, and professional work: with concrete walkthroughs you can follow along with.
 
-**Unlock every feature.** Image generation and editing with Nano Banana. Video creation with Gemini Omni. Native video and audio understanding. YouTube summarization. Live audio conversations. Canvas for collaborative content. Gems (custom assistants). Connected apps, from Maps and Gmail to Instacart and OpenTable. Tasks that keep working while you are away. Deep Research and Gemini Notebook (formerly NotebookLM). The 1M+ token context window.
+**Unlock every feature.** Image generation and editing with Nano Banana. Video creation with Gemini Omni. Native video and audio understanding. YouTube summarization. Live audio conversations. Canvas for collaborative content. Skills that teach Gemini your recurring work. Connected apps, from Maps and Gmail to Instacart and OpenTable. Tasks that keep working while you are away. Deep Research and Gemini Notebook (formerly NotebookLM). The 1M+ token context window.
 
 **Live inside Google Workspace.** The chapter most other Gemini books skip: Gemini in Gmail, Docs, Sheets, Slides, Meet, and Drive, with workflows that pull context from your actual work.
 
 **Get better results.** Prompting fundamentals tuned for Gemini, strategies for working with massive context windows, Deep Think for complex reasoning, and output formatting for any destination.
 
-**Use it for your world.** Targeted chapters for students and educators, business teams, developers (Gemini Code Assist, Antigravity, Vertex AI), and creators (Nano Banana, Gemini Omni, video understanding).
+**Use it for your world.** Targeted chapters for students and educators, business teams, developers (Google Antigravity, Gemini Code Assist, Vertex AI), and creators (Nano Banana, Gemini Omni, video understanding).
 
 **Stay safe and informed.** Honest coverage of hallucinations, image-generation biases, Google Activity controls, Workspace data protections, and the ethical questions every user should be thinking about.
 
@@ -71,4 +71,4 @@ If your work already lives in Google Workspace, Gemini isn't an add-on: it's a f
 
 Whether you're opening Gemini for the first time or you've been using it daily and want to finally understand the full toolkit, this is the only book you need.
 
-**Includes coverage of Gemini 4 Hydrogen, Neon, and Carbon, Deep Research, Tasks, Gemini Spark, Nano Banana, Gemini Omni, Gems, Canvas, Workspace integration, Gemini Notebook, and every major 2026 feature.**
+**Includes coverage of Gemini 4 Hydrogen, Neon, and Carbon, Deep Research, Tasks, skills, Nano Banana, Gemini Omni, Canvas, Workspace integration, Gemini Notebook, and every major 2026 feature.**
