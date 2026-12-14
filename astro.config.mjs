@@ -2,9 +2,9 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import cloudflare from '@astrojs/cloudflare';
 
-// Press runs on Cloudflare WORKERS (migrated from Pages 2026-06; adapter v13 is
-// Workers-only). The cloudflare adapter builds to dist/client + dist/server and
-// generates dist/server/wrangler.json (the deploy config). Route handlers read
+// Press runs on Cloudflare WORKERS (migrated from Pages 2026-06). Since Astro 7 /
+// adapter v15 the Worker config is cloudflare.config.ts (not wrangler.toml) and
+// the build writes .cloudflare/output, deployed with `cf deploy`. Route handlers read
 // D1 / R2 / other bindings via `import { env } from 'cloudflare:workers'`
 // (see src/lib/env.ts). SSR "server" output; content collections still
 // prerender at build time. imageService 'compile' keeps build-time image

@@ -1,3 +1,9 @@
+# NOTE (2026-12): NO LONGER USED FOR BUILD OR DEPLOY.
+# Since Astro 7 / @astrojs/cloudflare v15, the Worker config lives in
+# cloudflare.config.ts and deploys run `cf deploy`. This file is kept only for
+# Wrangler-only commands (npm run db:migrate:*). If you change a binding, change
+# it in cloudflare.config.ts too. Delete this file once nothing uses Wrangler.
+#
 # Cloudflare WORKERS configuration for press.finnoybu.org.
 #
 # Migrated from Cloudflare Pages → Workers 2026-06 (CF Pages deprecated Apr 2025;
