@@ -25,7 +25,7 @@ per Cloudflare environment (e.g. once for prod). Replace placeholders.
 # 1. Install
 npm install            # use npm run lock:wsl on Windows to regenerate lockfile
 
-# 2. Create D1 database (returns a database_id — paste into wrangler.toml)
+# 2. Create D1 database (returns a database_id — paste into cloudflare.config.ts)
 wrangler d1 create finnoybu-press
 
 # 3. Create R2 bucket
@@ -47,7 +47,7 @@ wrangler r2 object put finnoybu-press-pdfs/<slug>/<slug>.epub --file=output/digi
 
 ```sh
 npm run dev               # astro dev — runs without D1/R2; auth no-ops
-npm run pages:preview     # wrangler pages dev (full Workers runtime + D1/R2)
+npm run preview           # cf dev (full Workers runtime + D1/R2)
 ```
 
 In `astro dev`, sign-in is no-op (no D1, no SES). To exercise auth locally,

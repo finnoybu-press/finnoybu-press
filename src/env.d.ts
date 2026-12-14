@@ -10,7 +10,7 @@ declare module 'cloudflare:workers' {
 }
 
 interface Env {
-  // Cloudflare bindings (wrangler.toml)
+  // Cloudflare bindings (cloudflare.config.ts)
   DB: D1Database;
   PDFS: R2Bucket;
 
