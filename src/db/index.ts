@@ -9,7 +9,7 @@ export function getDb() {
   const env = cfEnv as Env | undefined;
   if (!env?.DB) {
     throw new Error(
-      'D1 binding `DB` not found on runtime env. Make sure wrangler.toml ' +
+      'D1 binding `DB` not found on runtime env. Make sure cloudflare.config.ts ' +
         'declares the binding and the Worker has it bound.',
     );
   }
