@@ -17,7 +17,7 @@ const handler: APIRoute = async (ctx) => {
       JSON.stringify({
         error: 'Auth not configured',
         detail:
-          'Server is missing D1 binding or BETTER_AUTH_SECRET. Configure wrangler.toml and Cloudflare secrets.',
+          'Server is missing D1 binding or BETTER_AUTH_SECRET. Configure cloudflare.config.ts and Cloudflare secrets.',
       }),
       { status: 503, headers: { 'content-type': 'application/json' } },
     );
