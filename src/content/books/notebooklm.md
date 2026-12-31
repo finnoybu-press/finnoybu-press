@@ -36,6 +36,7 @@ newer_edition:
     - type: kindle
       label: Kindle
       price: $9.99
+      url: https://www.amazon.com/dp/B0HYKQPN65
     - type: paperback
       label: Paperback
       price: $19.99
